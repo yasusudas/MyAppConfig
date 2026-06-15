@@ -1,0 +1,2 @@
+# MyAppConfig
+自分が使っているいろんなアプリのconfigファイルを掲載
