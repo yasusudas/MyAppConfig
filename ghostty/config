@@ -1,0 +1,74 @@
+# ターミナル背景色
+background = 1f1f28
+
+# 通常文字色
+foreground = dcd7ba
+
+# 選択範囲の背景色
+selection-background = 223249
+
+# 選択範囲の文字色
+selection-foreground = dcd7ba
+
+# カーソルの色
+cursor-color = dcd7ba
+
+# カーソル上の文字色
+cursor-text = 1f1f28
+
+# 文字セルの高さを10%調整する
+adjust-cell-height = 10%
+
+# ウィンドウの色空間をsRGBにする
+window-colorspace = srgb
+
+# ターミナルウィンドウの背景不透明度を95%にする
+background-opacity = 0.95
+
+# 背景ぼかしの強さ
+background-blur-radius = 20
+
+# 太字を明るい色として扱わない
+bold-is-bright = false
+
+# ウィンドウ左右の余白
+window-padding-x = 10
+
+# ウィンドウ上下の余白
+window-padding-y = 10
+
+# 上下左右の余白バランスを自動調整する
+window-padding-balance = true
+
+# macOSのタイトルバーを透明にする
+macos-titlebar-style = transparent
+
+# macOSのウィンドウ影を有効にする
+macos-window-shadow = true
+
+# タイピング中にマウスカーソルを非表示にする
+mouse-hide-while-typing = true
+
+# クリップボードからの読み取りを許可する
+clipboard-read = allow
+
+# クリップボードへの書き込みを許可する
+clipboard-write = allow
+
+# Kanagawaテーマの配色設定
+palette = 0=#1f1f28
+palette = 1=#e82424
+palette = 2=#76946a
+palette = 3=#ff9e3b
+palette = 4=#658594
+palette = 5=#957fb8
+palette = 6=#9cabca
+palette = 7=#dcd7ba
+palette = 8=#2a2a37
+palette = 9=#ff5d62
+palette = 10=#98bb6c
+palette = 11=#e6c384
+palette = 12=#7fb4ca
+palette = 13=#d27e99
+palette = 14=#a3d4d5
+palette = 15=#dcd7ba
